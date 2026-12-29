@@ -16,7 +16,7 @@ En 2023 y 2024 el Perú vivió las peores epidemias de dengue de su historia, co
 | **H1:** ¿los factores climáticos cambian por región? | **Sí.** En la costa norte domina la temperatura; en la selva, la humedad, la lluvia y el viento (SHAP) |
 | **H2:** ¿el clima mejora el pronóstico? | **No de forma consistente.** Con 9 años de prueba, el clima reduce el error en solo 8 a 11 de 17 departamentos, con una mejora mediana de −1,3 % a +1,6 % |
 | **H3:** ¿el desempeño cae en periodos atípicos? | **Sí.** En Lima (dengue emergente en 2023), un modelo con solo la historia local falla; uno entrenado con la costa reduce el error un 30 % |
-| Alertas de brote | Avisar que un brote **sigue** es fácil (≈ 90 % de recall y precisión). Anticipar un brote **nuevo** es difícil: el 12–21 % a 2–4 semanas |
+| Alertas de brote | Avisar que un brote **sigue** es fácil (≈ 90 % de recall y precisión). Anticipar un brote **nuevo** es difícil: a 2–4 semanas, los modelos anticipan el 12–20 % de los 134 brotes nuevos y ninguno supera a la persistencia (hasta 25 %) |
 
 ![Casos observados y pronosticados en 2025 en Piura, Loreto y San Martín](outputs/fuera_de_muestra_2025.png)
 
