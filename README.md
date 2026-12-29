@@ -10,7 +10,7 @@ En 2023 y 2024 el Perú vivió las peores epidemias de dengue de su historia, co
 
 | Pregunta | Resultado |
 |---|---|
-| ¿Se puede pronosticar? | Sí. XGBoost aprendiendo el **cambio** semanal de casos supera a la persistencia en 9 a 13 de 17 departamentos (2016–2024). En **2025**, un año que ningún modelo vio, la supera en 11 a 13 de 17 |
+| ¿Se puede pronosticar? | Sí. XGBoost aprendiendo el **cambio** semanal de casos supera a la persistencia en 9 a 13 de 17 departamentos (2016–2024). En **2025**, un año que ningún modelo vio, la supera en 11 a 13 de 17, con una mejora mediana de ~3 %. La excepción es Piura a 3–4 semanas: el modelo sobreestima la subida estacional que aprendió de años epidémicos |
 | **H1:** ¿los factores climáticos cambian por región? | **Sí.** En la costa norte domina la temperatura; en la selva, la humedad, la lluvia y el viento (SHAP) |
 | **H2:** ¿el clima mejora el pronóstico? | **No de forma consistente.** Con 9 años de prueba, el clima reduce el error en solo 8 a 11 de 17 departamentos, con una mejora mediana de −1,3 % a +1,6 % |
 | **H3:** ¿el desempeño cae en periodos atípicos? | **Sí.** En Lima (dengue emergente en 2023), un modelo con solo la historia local falla; uno entrenado con la costa reduce el error un 30 % |
