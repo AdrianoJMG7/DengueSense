@@ -1,0 +1,6 @@
+# Estadísticas de lenguaje de GitHub (Linguist)
+# Lo genera scripts/12_exportar_interfaz_html.py: no se edita a mano.
+DengueSense.html linguist-generated
+# Escrita a mano, no es un archivo generado: "vendored" la saca de las
+# estadísticas sin ocultar sus cambios en los diffs.
+scripts/plantilla_interfaz.html linguist-vendored
