@@ -2,7 +2,7 @@
 
 **Pronóstico semanal de dengue y alertas de brote por departamento en el Perú, con 1 a 4 semanas de anticipación.**
 
-En 2023 y 2024 el Perú vivió las peores epidemias de dengue de su historia, con más de 250 000 casos al año. La respuesta suele ser reactiva: se actúa cuando los casos ya superaron el canal endémico. DengueSense pronostica los casos semanales de 17 departamentos con aprendizaje automático (XGBoost y LSTM). Usa los casos notificados, el clima y el Índice Costero El Niño (ICEN), y explica qué factores climáticos pesan en cada región con SHAP.
+En 2023 y 2024 el Perú vivió las peores epidemias de dengue de su historia, con más de 250 000 casos al año. La respuesta suele ser reactiva: se actúa cuando los casos ya superaron el canal endémico. DengueSense pronostica los casos semanales de 17 departamentos con aprendizaje automático. **El modelo final es XGBoost sin clima**: usa los casos de las semanas previas y la estacionalidad. También se entrenaron versiones con clima e Índice Costero El Niño (ICEN), para medir si mejoran el pronóstico y explicar con SHAP qué factores climáticos pesan en cada región. Una red LSTM se probó como extensión.
 
 **Para ver los resultados sin instalar nada:** abre [`DengueSense.html`](DengueSense.html) con doble clic. Tiene un mapa de riesgo y gráficos interactivos, con los datos y Plotly.js incrustados. Solo el mapa necesita conexión: Plotly descarga de `cdn.plot.ly` un archivo de geografía y, sin él, el mapa sale en blanco. El resto del tablero funciona sin internet. El artículo completo está en [`docs/articulo/`](docs/articulo/), en Word y PDF y en formato IEEE.
 
