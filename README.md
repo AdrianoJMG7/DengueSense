@@ -4,7 +4,7 @@
 
 En 2023 y 2024 el Perú vivió las peores epidemias de dengue de su historia, con más de 250 000 casos al año. La respuesta suele ser reactiva: se actúa cuando los casos ya superaron el canal endémico. DengueSense pronostica los casos semanales de 17 departamentos con aprendizaje automático (XGBoost y LSTM). Usa los casos notificados, el clima y el Índice Costero El Niño (ICEN), y explica qué factores climáticos pesan en cada región con SHAP.
 
-**Para ver los resultados sin instalar nada:** abre [`DengueSense.html`](DengueSense.html) con doble clic. Tiene mapas de riesgo y gráficos interactivos, y funciona sin internet. El artículo completo está en [`docs/articulo/`](docs/articulo/), en Word y PDF y en formato IEEE.
+**Para ver los resultados sin instalar nada:** abre [`DengueSense.html`](DengueSense.html) con doble clic. Tiene un mapa de riesgo y gráficos interactivos, con los datos y Plotly.js incrustados. Solo el mapa necesita conexión: Plotly descarga de `cdn.plot.ly` un archivo de geografía y, sin él, el mapa sale en blanco. El resto del tablero funciona sin internet. El artículo completo está en [`docs/articulo/`](docs/articulo/), en Word y PDF y en formato IEEE.
 
 ## Resultados principales
 
