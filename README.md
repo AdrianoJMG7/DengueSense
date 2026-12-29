@@ -1,5 +1,7 @@
 # DengueSense 🦟
 
+**Tablero en línea:** https://adrianojmg7.github.io/DengueSense/
+
 **Pronóstico semanal de dengue y alertas de brote por departamento en el Perú, con 1 a 4 semanas de anticipación.**
 
 En 2023 y 2024 el Perú vivió las peores epidemias de dengue de su historia, con más de 250 000 casos al año. La respuesta suele ser reactiva: se actúa cuando los casos ya superaron el canal endémico. DengueSense pronostica los casos semanales de 17 departamentos con aprendizaje automático. **El modelo final es XGBoost sin clima**: usa los casos de las semanas previas y la estacionalidad. También se entrenaron versiones con clima e Índice Costero El Niño (ICEN), para medir si mejoran el pronóstico y explicar con SHAP qué factores climáticos pesan en cada región. Una red LSTM se probó como extensión.
@@ -30,6 +32,7 @@ Más detalle en el artículo y en [`docs/notas.md`](docs/notas.md), que registra
 
 ```
 DengueSense.html          interfaz completa en un solo archivo (abrir con doble clic)
+index.html, .nojekyll     publicación en GitHub Pages; index.html redirige a DengueSense.html
 app/                      la misma interfaz en Streamlit
   tablero.py, LEEME.md    aplicación y su guía
   peru_departamental.geojson   límites de los departamentos para el mapa
