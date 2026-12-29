@@ -19,3 +19,6 @@ modelos/
 
 # Dependencias de Node (scripts/articulo/generar_docx.js)
 node_modules/
+
+# Configuración local de Devin
+.devin/
