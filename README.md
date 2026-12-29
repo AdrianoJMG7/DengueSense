@@ -22,13 +22,17 @@ Más detalle en el artículo y en [`docs/notas.md`](docs/notas.md), que registra
 
 ```
 DengueSense.html          interfaz completa en un solo archivo (abrir con doble clic)
-app/tablero.py            la misma interfaz en Streamlit
+app/                      la misma interfaz en Streamlit
+  tablero.py, LEEME.md    aplicación y su guía
+  peru_departamental.geojson   límites de los departamentos para el mapa
+.streamlit/config.toml    tema de la interfaz en Streamlit
 scripts/                  limpieza, panel y utilidades
   01_importar.py ... 06_modelado_prep.py   limpieza y panel celda × semana
   07_panel_region.py      panel departamento × semana (clima ponderado, población, incidencia)
   10_validacion_externa.py  comparación con OpenDengue y el Minsa
   11_verificar_supuestos.py comprobación de mm4_lag2, anomalías, ICEN y calendario
   12_exportar_interfaz_html.py  genera DengueSense.html
+  plantilla_interfaz.html   plantilla que usa el script 12
   comun.py, modelado.py   división temporal, regiones y funciones de modelado compartidas
   articulo/               genera las figuras, tablas y el Word del artículo
 notebooks/
@@ -42,7 +46,11 @@ outputs/                  métricas (CSV) y figuras
 docs/
   notas.md, diccionario.csv   decisiones, hallazgos y diccionario de datos
   articulo/                   artículo IEEE (Word y PDF)
-data/                     datos (no se suben a git; ver abajo)
+data/
+  external/               población del INEI (en git)
+  raw/, interim/, processed/   datos pesados (no se suben a git; ver abajo)
+modelos/                  modelos entrenados por el notebook 13 (no se suben a git)
+requirements.txt          dependencias de Python
 ```
 
 ## Cómo reproducirlo
@@ -75,13 +83,13 @@ python scripts/10_validacion_externa.py      # opcional, descarga OpenDengue
 python scripts/11_verificar_supuestos.py     # opcional
 ```
 
-**4. Modelos.** Ejecuta los notebooks en orden: 08, 09, 11, 12, 13 y 14. El 09 tarda unos 15 minutos. El 11 reutiliza sus predicciones guardadas; con `REENTRENAR = True` vuelve a entrenar en unos 30 minutos.
+**4. Modelos.** Ejecuta los notebooks en orden: 08, 09, 11, 12, 13 y 14. El 09 tarda unos 15 minutos. El 11 entrena la primera vez, en unos 30 minutos, y guarda sus predicciones en `data/processed/`; después las reutiliza, salvo que pongas `REENTRENAR = True`.
 ```powershell
 cd notebooks
 jupyter nbconvert --to notebook --execute --inplace 08_lineas_base.ipynb
 ```
 
-**5. Interfaz y artículo:**
+**5. Interfaz y artículo**, desde la raíz del repositorio (`cd ..` si vienes del paso 4):
 ```powershell
 streamlit run app/tablero.py                  # interfaz en el navegador
 python scripts/12_exportar_interfaz_html.py   # regenera DengueSense.html
