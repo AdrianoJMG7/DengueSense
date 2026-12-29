@@ -16,6 +16,14 @@ En 2023 y 2024 el Perú vivió las peores epidemias de dengue de su historia, co
 | **H3:** ¿el desempeño cae en periodos atípicos? | **Sí.** En Lima (dengue emergente en 2023), un modelo con solo la historia local falla; uno entrenado con la costa reduce el error un 30 % |
 | Alertas de brote | Avisar que un brote **sigue** es fácil (≈ 90 % de recall y precisión). Anticipar un brote **nuevo** es difícil: el 12–21 % a 2–4 semanas |
 
+![Casos observados y pronosticados en 2025 en Piura, Loreto y San Martín](outputs/fuera_de_muestra_2025.png)
+
+*Prueba fuera de muestra: pronóstico a 2 semanas para 2025, con casos provisionales que el modelo nunca usó. El XGBoost sin clima supera a la persistencia en 12 de 17 departamentos con esa anticipación.*
+
+![Peso de cada factor climático por departamento según SHAP](outputs/fase3_shap_categorias.png)
+
+*Peso de cada factor climático a 2 semanas (SHAP): la temperatura destaca en Piura (51 %) y Lambayeque (65 %); en la selva el peso se reparte entre humedad, lluvia y viento. SHAP muestra asociaciones, no causalidad.*
+
 Más detalle en el artículo y en [`docs/notas.md`](docs/notas.md), que registra cada decisión y sus cifras.
 
 ## Estructura
