@@ -22,7 +22,7 @@ Se abre en http://localhost:8501. No entrena nada: usa resultados ya calculados.
 - `peru_departamental.geojson`: límites de los departamentos, solo para dibujar el mapa. Viene de [*peru-geojson*](https://github.com/juaneladio/peru-geojson) de Juan Eladio, basado en el INEI, con licencia **MPL-2.0**.
 
 ## Versión en un solo archivo HTML
-`DengueSense.html`, en la raíz del proyecto, tiene la misma interfaz en un solo archivo. **Cualquier persona puede abrirlo con doble clic**, sin Python, sin instalar nada y sin internet, porque los datos y Plotly.js van incrustados (unos 9 MB). Para regenerarlo cuando cambien los resultados:
+`DengueSense.html`, en la raíz del proyecto, tiene la misma interfaz en un solo archivo. **Cualquier persona puede abrirlo con doble clic**, sin Python y sin instalar nada, porque los datos y Plotly.js van incrustados (unos 9 MB). Solo el mapa necesita conexión, para cargar un archivo de `cdn.plot.ly`; sin él sale en blanco, y el resto funciona sin internet. Para regenerarlo cuando cambien los resultados:
 
 ```powershell
 python scripts/12_exportar_interfaz_html.py

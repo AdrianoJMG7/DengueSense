@@ -1,8 +1,9 @@
 # -*- coding: utf-8 -*-
 """
 12_exportar_interfaz_html.py - Genera DengueSense.html: la interfaz del proyecto
-en un solo archivo HTML que cualquiera puede abrir con doble clic, sin Python,
-sin instalar nada y sin internet.
+en un solo archivo HTML que cualquiera puede abrir con doble clic, sin Python
+y sin instalar nada. Solo el mapa necesita conexion, para cargar un archivo de
+cdn.plot.ly; sin el sale en blanco, y el resto funciona sin internet.
 
 Incrusta los datos (los mismos que usa app/tablero.py) y la libreria Plotly.js.
 Volver a ejecutarlo cada vez que cambien los resultados:
