@@ -66,7 +66,14 @@ pip install torch --index-url https://download.pytorch.org/whl/cpu
 
 **2. Datos.** Los archivos pesados no están en git. Colócalos en `data/raw/`:
 - `datos_abiertos_vigilancia_dengue_2000_2024.csv` y `datos_abiertos_vigilancia_dengue_2000_2025.csv`, del CDC-MINSA ([datos abiertos](https://www.datosabiertos.gob.pe/dataset/vigilancia-epidemiol%C3%B3gica-de-dengue)).
-- `clima_celda_semana.csv`, `icen_mensual.csv`, `mapa_ubigeo_celda.csv` y `distritos_dengue_centroides.csv`.
+- Cuatro tablas ya preparadas; los scripts las leen, pero no las descargan ni las generan:
+
+| Archivo | Contenido | Fuente |
+|---|---|---|
+| `clima_celda_semana.csv` | Clima semanal en 181 celdas de grilla, 2010–2024, con rezagos y anomalías ya calculados | No está documentada |
+| `icen_mensual.csv` | ICEN mensual 2009–2024 y sus rezagos | El índice es del ENFEN; no está documentado de dónde se descargó la tabla ni quién calculó los rezagos |
+| `mapa_ubigeo_celda.csv` | Celda de clima asignada a cada uno de 660 distritos | No está documentada |
+| `distritos_dengue_centroides.csv` | Coordenadas, casos 2011–2024 e indicadores sociales de 660 distritos | No está documentada; el [diccionario](docs/diccionario.csv) solo atribuye al INEI los indicadores de IDH y pobreza |
 
 La población del INEI ya está en `data/external/`.
 
